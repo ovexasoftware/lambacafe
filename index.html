@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamba Cafe & Restaurant | İstanbul'un En Şık Gece Lounge Deneyimi</title>
+    <meta name="description" content="İstanbul Zeytinburnu'nda premium lezzetler, göz alıcı modern lounge tasarımı ve eşsiz kokteyllerle dolu büyüleyici bir gece deneyimi. Lamba Cafe & Restaurant.">
+    <meta name="keywords" content="Lamba restaurant, Zeytinburnu lüks lounge, İstanbul elit restoran, kokteyl bar istanbul, şık akşam yemeği">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lamba.istanbul/">
+    <meta property="og:title" content="Lamba Cafe & Restaurant | İstanbul'un En Şık Gece Lounge Deneyimi">
+    <meta property="og:description" content="Zeytinburnu'nda premium lezzetler, modern lounge tasarımı ve eşsiz kokteyllerle dolu büyüleyici bir gece deneyimi.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1200">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Loading Screen -->
+    <div id="loader" class="loader-container" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-logo">L A M B A</div>
+            <div class="loader-line-box">
+                <div class="loader-line"></div>
+            </div>
+            <div class="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Mouse Glow Aura -->
+    <div id="mouse-glow" class="mouse-glow" aria-hidden="true"></div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="brand-logo" aria-label="Lamba Cafe & Restaurant Anasayfa">
+                <span>LAMBA</span>
+                <small>LOUNGE</small>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Ana Menü">
+                <a href="#about" class="nav-link">Hikayemiz</a>
+                <a href="#menu" class="nav-link">İmza Menü</a>
+                <a href="#chef" class="nav-link">Şefin Felsefesi</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#reviews" class="nav-link">Yorumlar</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </nav>
+
+            <div class="header-cta">
+                <button class="btn btn-gold btn-reserve-trigger" aria-haspopup="dialog" aria-expanded="false">
+                    <span>Masa Rezervasyonu</span>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Menüyü Aç/Kapat" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Fullscreen Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-wrapper">
+                <div class="hero-bg-zoom"></div>
+                <div class="hero-overlay"></div>
+                <!-- Ambient Floating Lights -->
+                <div class="ambient-light light-1"></div>
+                <div class="ambient-light light-2"></div>
+            </div>
+            
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline reveal-item">Zeytinburnu • İstanbul</span>
+                    <h1 class="hero-title reveal-item">Şehrin En Şık<br>Buluşma Noktası</h1>
+                    <p class="hero-subtitle reveal-item">Lezzet • Atmosfer • Özel Deneyim</p>
+                    
+                    <div class="hero-actions reveal-item">
+                        <button class="btn btn-gold btn-reserve-trigger">
+                            <span>Masanızı Planlayın</span>
+                        </button>
+                        <a href="#menu" class="btn btn-outline">
+                            <span>Menüyü Keşfedin</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" aria-hidden="true">
+                <div class="mouse-scroll">
+                    <div class="wheel"></div>
+                </div>
+                <span>Aşağı Kaydır</span>
+            </div>
+        </section>
+
+        <!-- About Section (Editorial Layout) -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text-col reveal-on-scroll fade-in-left">
+                        <span class="section-tag">Zamanın Ötesinde</span>
+                        <h2 class="section-title">Loş Işıkların<br>Büyülü Dünyası</h2>
+                        <p class="about-description">
+                            Lamba, İstanbul'un kalbinde, modern mimarinin ve premium lounge estetiğinin buluştuğu eşsiz bir durak. Şeflerimizin titizlikle hazırladığı füzyon lezzetler, göz alıcı ışık tasarımları ve loş atmosferimizle akşamlarınızı unutulmaz bir ritüele dönüştürüyoruz.
+                        </p>
+                        <p class="about-description">
+                            Zeytinburnu sahil esintisine yakın, lüks detaylarla harmanlanmış şık ortamımızda her anı özel kılmak için tasarlanmış iç mekanımız sizi büyüleyecek.
+                        </p>
+                        
+                        <!-- Counters -->
+                        <div class="counter-grid">
+                            <div class="counter-item">
+                                <span class="counter-number" data-target="5000">0</span>
+                                <span class="counter-label">Misafir / Ay</span>
+                            </div>
+                            <div class="counter-item">
+                                <span class="counter-number" data-target="4.9" data-decimals="1">0</span>
+                                <span class="counter-label">Değerlendirme</span>
+                            </div>
+                            <div class="counter-item">
+                                <span class="counter-text">Her Gün</span>
+                                <span class="counter-label">Taze Lezzet</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visuals-col reveal-on-scroll fade-in-right">
+                        <div class="about-image-wrapper image-parallax" data-speed="1.1">
+                            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=800" alt="Lamba şık masa düzeni" class="about-img-main">
+                        </div>
+                        <div class="about-image-secondary image-parallax" data-speed="1.3">
+                            <img src="https://images.unsplash.com/photo-1574096079513-d8259312b785?q=80&w=600" alt="Lamba gurme tabak sunumu" class="about-img-sub">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Menu Section -->
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <div class="menu-header reveal-on-scroll fade-in-up">
+                    <span class="section-tag">Sanatsal Sunumlar</span>
+                    <h2 class="section-title text-center">İmza Lezzetlerimiz</h2>
+                    <p class="section-desc">Damakta kalıcı izler bırakan, gurme malzemelerle hazırlanmış seçkin şef tabaklarımız.</p>
+                </div>
+
+                <div class="menu-list">
+                    <!-- Menu Item 1 -->
+                    <div class="menu-showcase-panel reveal-on-scroll slide-in-left">
+                        <div class="panel-img-box">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800" alt="Altın Antrikot Steak">
+                        </div>
+                        <div class="panel-info-box">
+                            <div class="panel-meta">
+                                <span class="dish-tag">Chef's Signature</span>
+                                <span class="dish-price">₺1.450</span>
+                            </div>
+                            <h3 class="dish-title">24 Ayar Altın Yapraklı Kuru Dinlendirilmiş Antrikot</h3>
+                            <p class="dish-desc">45 gün özel Himalaya tuzu odasında kuru dinlendirilmiş antrikot, trüf yağlı taze kuşkonmaz ve yenebilir altın yaprakları eşliğinde.</p>
+                            <div class="panel-footer">
+                                <span class="panel-detail"><i class="fa-regular fa-clock"></i> Hazırlanış: 25 Dk</span>
+                                <span class="panel-detail"><i class="fa-solid fa-pepper-hot"></i> Orta Acılı</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 2 -->
+                    <div class="menu-showcase-panel reveal-on-scroll slide-in-right">
+                        <div class="panel-img-box">
+                            <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?q=80&w=800" alt="Siyah Trüflü Risotto">
+                        </div>
+                        <div class="panel-info-box">
+                            <div class="panel-meta">
+                                <span class="dish-tag">Gurme Tercihi</span>
+                                <span class="dish-price">₺820</span>
+                            </div>
+                            <h3 class="dish-title">Yabani Mantarlı ve Siyah Trüflü Risotto</h3>
+                            <p class="dish-desc">İtalyan Arborio pirinci, taze toplanmış porçini mantarları, 24 aylık eskitilmiş parmesan tekerinde harmanlanmış siyah trüf dilimleri.</p>
+                            <div class="panel-footer">
+                                <span class="panel-detail"><i class="fa-regular fa-clock"></i> Hazırlanış: 20 Dk</span>
+                                <span class="panel-detail"><i class="fa-solid fa-leaf"></i> Vejetaryen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 3 -->
+                    <div class="menu-showcase-panel reveal-on-scroll slide-in-left">
+                        <div class="panel-img-box">
+                            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=800" alt="Lamba İmza Kokteyl">
+                        </div>
+                        <div class="panel-info-box">
+                            <div class="panel-meta">
+                                <span class="dish-tag">Özel Miksoloji</span>
+                                <span class="dish-price">₺480</span>
+                            </div>
+                            <h3 class="dish-title">Altın Küre Füme Kokteyl</h3>
+                            <p class="dish-desc">Altın rom, safran şurubu, taze lime suyu ve meşe talaşı dumanı ile masanızda tütsülenerek sunulan lüks kokteyl sanat eseri.</p>
+                            <div class="panel-footer">
+                                <span class="panel-detail"><i class="fa-solid fa-whiskey-glass"></i> Alkol Derecesi: Orta</span>
+                                <span class="panel-detail"><i class="fa-regular fa-star"></i> Eşsiz Sunum</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chef Experience Section -->
+        <section id="chef" class="chef-section section-padding">
+            <div class="container">
+                <div class="chef-grid">
+                    <div class="chef-img-col reveal-on-scroll scale-up">
+                        <div class="chef-image-frame">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=800" alt="Executive Chef Ahmet Yılmaz" class="chef-portrait">
+                            <div class="chef-badge">
+                                <span>Executive Chef</span>
+                                <strong>Ahmet Yılmaz</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chef-text-col reveal-on-scroll fade-in-right">
+                        <span class="section-tag">Sanat ve Tutku</span>
+                        <h2 class="section-title">Her Tabak Bir Hikaye Anlatır</h2>
+                        <blockquote class="chef-quote">
+                            "Mutfak benim için sadece yemek yapılan bir yer değil; tatların, kokuların ve hislerin tuval üzerine işlendiği bir güzel sanatlar atölyesidir. Lamba Lounge için hazırladığımız özel menüde, geleneksel Türk dokunuşlarını dünya füzyon teknikleriyle birleştirerek ezber bozuyoruz."
+                        </blockquote>
+                        <p class="chef-philosophy">
+                            Lamba'nın arkasındaki mutfak felsefesi, her malzemenin en tazesini ve en kalitelisini seçerek, özünü bozmadan modern sunum teknolojileri ile misafirlerimize sunmaya dayanır. Estetik, tat ve koku dengesi duyularınızı harekete geçirecek.
+                        </p>
+                        <div class="chef-signature">
+                            <span class="sig-title">Ahmet Yılmaz</span>
+                            <span class="sig-sub">Mutfak Direktörü</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Magazine-Style Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding">
+            <div class="container">
+                <div class="gallery-header reveal-on-scroll fade-in-up">
+                    <span class="section-tag">Estetik Ayrıntılar</span>
+                    <h2 class="section-title">Lamba Dünyasından Kareler</h2>
+                </div>
+
+                <div class="gallery-masonry">
+                    <div class="gallery-item item-large reveal-on-scroll fade-in-up">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800" alt="Lamba Lounge Salon Detayı">
+                            <div class="gallery-overlay-text">
+                                <h3>Seçkin Ambiyans</h3>
+                                <span>Gece Işıkları</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-on-scroll fade-in-up" data-delay="100">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=800" alt="Gurme Tatlı Sunumu">
+                            <div class="gallery-overlay-text">
+                                <h3>Füzyon Tatlılar</h3>
+                                <span>İncelikli Lezzetler</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-on-scroll fade-in-up" data-delay="200">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800" alt="Mutfakta Ateş Şovu">
+                            <div class="gallery-overlay-text">
+                                <h3>Mutfak Sanatı</h3>
+                                <span>Ateşle Dans</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-on-scroll fade-in-up">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?q=80&w=800" alt="Elit Kadeh Tasarımı">
+                            <div class="gallery-overlay-text">
+                                <h3>Premium Seçki</h3>
+                                <span>Mahzen & Kadehler</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item item-wide reveal-on-scroll fade-in-up" data-delay="150">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=800" alt="Miksoloji Sanatı">
+                            <div class="gallery-overlay-text">
+                                <h3>Eşsiz Miksoloji</h3>
+                                <span>Kokteyl Atölyesi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item reveal-on-scroll fade-in-up" data-delay="250">
+                        <div class="gallery-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800" alt="Baharatlı Sıcak Başlangıçlar">
+                            <div class="gallery-overlay-text">
+                                <h3>Gastronomi Deneyimi</h3>
+                                <span>Taze Başlangıçlar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" class="reviews-section section-padding">
+            <div class="container">
+                <div class="reviews-header reveal-on-scroll fade-in-up">
+                    <span class="section-tag">Misafir Deneyimleri</span>
+                    <h2 class="section-title text-center">Fısıldanan Kelimeler</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Review 1 -->
+                    <div class="review-card reveal-on-scroll fade-in-up">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"İstanbul'da gittiğim en büyüleyici gece mekanlarından biri. Loş lamba konsepti ve masaya servis edilen füme kokteylleri tam anlamıyla mükemmeldi. Gold ve siyah detaylar mekana aşırı premium bir hava katmış."</p>
+                        <div class="review-author">
+                            <span class="author-name">Buse Derinsu</span>
+                            <span class="author-title">Kreatif Direktör</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card reveal-on-scroll fade-in-up" data-delay="150">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Himalaya tuzu odasında dinlendirilen altın yapraklı steak tek kelimeyle efsaneydi. Şef Ahmet Bey'in masamıza gelip yemeğin hikayesini anlatması çok zarif bir jestti. Zeytinburnu için dünya standartlarında."</p>
+                        <div class="review-author">
+                            <span class="author-name">Caner Şen</span>
+                            <span class="author-title">Yatırımcı</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card reveal-on-scroll fade-in-up" data-delay="300">
+                        <div class="review-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Yabani mantarlı trüflü risottoyu mutlaka denemelisiniz. Akustik ses tasarımı, harika mimari aydınlatma ve göz alıcı estetik. İş yemekleri ve özel kutlamalar için ilk tercihim artık."</p>
+                        <div class="review-author">
+                            <span class="author-name">Elif Soykan</span>
+                            <span class="author-title">Mimar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-bg-wrapper">
+                <div class="cta-bg-image"></div>
+                <div class="cta-overlay"></div>
+            </div>
+            <div class="cta-content-box reveal-on-scroll scale-up">
+                <span class="cta-tag">Premium Rezervasyon</span>
+                <h2>Lezzet Dolu Bir Akşam<br>Sizi Bekliyor</h2>
+                <p>Masanızı şimdiden ayırtın, bu büyüleyici gecenin bir parçası olun.</p>
+                <button class="btn btn-gold btn-reserve-trigger">
+                    <span>Hemen Rezervasyon Yapın</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info-col reveal-on-scroll fade-in-left">
+                        <span class="section-tag">Bize Ulaşın</span>
+                        <h2 class="section-title">Sizi Bekliyoruz</h2>
+                        
+                        <ul class="contact-details-list">
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <h3>Adres</h3>
+                                    <p>Kazlıçeşme Mah. Kennedy Cad. No:144, 34020 Zeytinburnu / İstanbul</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div class="detail-content">
+                                    <h3>Telefon</h3>
+                                    <p><a href="tel:+902125554433">+90 (212) 555 44 33</a></p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="detail-icon"><i class="fa-regular fa-clock"></i></div>
+                                <div class="detail-content">
+                                    <h3>Çalışma Saatleri</h3>
+                                    <p>Hafta İçi: 12:00 - 01:00<br>Hafta Sonu: 12:00 - 02:30</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="contact-social-actions">
+                            <a href="https://wa.me/905555555555" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> <span>WhatsApp Destek</span>
+                            </a>
+                            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+                                <i class="fa-brands fa-instagram"></i> <span>Instagram Takip</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-map-col reveal-on-scroll fade-in-right">
+                        <!-- Luxury dark-styled map placeholder -->
+                        <div class="luxury-map-placeholder">
+                            <div class="map-inner">
+                                <div class="map-glow"></div>
+                                <div class="map-marker">
+                                    <div class="pulse-ring"></div>
+                                    <i class="fa-solid fa-location-pin"></i>
+                                </div>
+                                <div class="map-details">
+                                    <strong>Lamba Lounge & Restaurant</strong>
+                                    <span>Zeytinburnu / İstanbul</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Minimal Premium Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>LAMBA</h2>
+                    <span>CAFE & RESTAURANT</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">Hikaye</a>
+                    <a href="#menu">Menü</a>
+                    <a href="#chef">Şef</a>
+                    <a href="#gallery">Galeri</a>
+                    <a href="#reviews">Yorumlar</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lamba Cafe & Restaurant. Tüm Hakları Saklıdır.</p>
+                <p class="agency-credit">Designed with passion for luxury</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Premium Slide-in Reservation Drawer -->
+    <div id="booking-drawer" class="booking-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+        <div class="drawer-overlay" id="drawer-overlay"></div>
+        <div class="drawer-content">
+            <button class="drawer-close-btn" id="drawer-close" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+            <div class="drawer-header">
+                <span class="drawer-subtitle">Lamba Cafe & Restaurant</span>
+                <h2 id="drawer-title" class="drawer-title">Rezervasyon Planlayın</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <form id="reservation-form" class="reservation-form">
+                <div class="form-group">
+                    <label for="res-name">Adınız Soyadınız</label>
+                    <input type="text" id="res-name" required placeholder="Örn. Ahmet Yılmaz">
+                </div>
+                <div class="form-group">
+                    <label for="res-phone">Telefon Numaranız</label>
+                    <input type="tel" id="res-phone" required placeholder="Örn. 0555 555 55 55">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="res-date">Tarih</label>
+                        <input type="date" id="res-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-time">Saat</label>
+                        <select id="res-time" required>
+                            <option value="" disabled selected>Saat Seçiniz</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                            <option value="21:00">21:00</option>
+                            <option value="22:00">22:00</option>
+                            <option value="23:00">23:00</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="res-guests">Kişi Sayısı</label>
+                    <select id="res-guests" required>
+                        <option value="" disabled selected>Kişi Seçiniz</option>
+                        <option value="1">1 Kişi</option>
+                        <option value="2">2 Kişi</option>
+                        <option value="3">3 Kişi</option>
+                        <option value="4">4 Kişi</option>
+                        <option value="5-8">5 - 8 Kişi</option>
+                        <option value="8+">8+ Kişi (Grup)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="res-note">Özel İstekler / Notlar</label>
+                    <textarea id="res-note" rows="3" placeholder="Örn. Cam kenarı masa, doğum günü kutlaması vb."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-submit-res">
+                    <span>Rezervasyonu Onayla</span>
+                </button>
+            </form>
+            
+            <div id="reservation-success" class="reservation-success-msg" aria-live="polite">
+                <i class="fa-regular fa-circle-check"></i>
+                <h3>Talebiniz Alındı</h3>
+                <p>Masa rezervasyon talebiniz başarıyla iletilmiştir. Temsilcimiz en kısa sürede sizinle iletişime geçecektir.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
